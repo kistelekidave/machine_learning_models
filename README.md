@@ -33,7 +33,7 @@ softmax, and cross-entropy loss.
 ## Supporting evaluation utilities
 
 [`metrics.py`](metrics.py) computes per-class and aggregated precision,
-recall, and F-scores from a confusion matrix, with micro, macro, and weighted
+recall, and F-scores from a confusion matrix, with micro, macro, and weighted macro
 averaging options. It also includes specificity calculations.
 
 ## Tools
